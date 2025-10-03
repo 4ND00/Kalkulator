@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double angka1, angka2, hasil;
+    char op;
+
+    cout << "=== Kalkulator Sederhana ===" << endl;
+    cout << "Masukkan angka pertama : ";
+    cin >> angka1;
+    cout << "Masukkan operator (+, -, *, /): ";
+    cin >> op;
+    cout << "Masukkan angka kedua   : ";
+    cin >> angka2;
+
+    if (op == '+') {
+        hasil = angka1 + angka2;
+    } else if (op == '-') {
+        hasil = angka1 - angka2;
+    } else if (op == '*') {
+        hasil = angka1 * angka2;
+    } else if (op == '/') {
+        if (angka2 != 0) {
+            hasil = angka1 / angka2;
+        } else {
+            cout << "Error: pembagian dengan nol!" << endl;
+            return 0;
+        }
+    } else {
+        cout << "Operator tidak valid!" << endl;
+        return 0;
+    }
+
+    cout << "Hasil: " << hasil << endl;
+    return 0;
+}
+          
